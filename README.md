@@ -79,13 +79,6 @@ The MLP achieved better test accuracy and Macro-F1, while Linear SVM had a small
 - PNG files – Confusion matrices, learning curves and class distribution
 - Model files – Trained SVM and MLP models
 
-##  Academic Context
-
-**Course:** ELL7286 – Introduction to Machine Learning  
-**Project:** Final Coding Assignment
-
-This project was developed as part of the course assignment and is shared for educational and portfolio purposes.
-
 ## ⚠️ Limitations
 
 The test partition represents a held-out user. The results therefore provide an evaluation on that user, rather than a guarantee of performance across all unseen users. Further testing with multiple held-out users would be useful.
